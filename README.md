@@ -10,4 +10,4 @@ c+h always! ✭ w2i if I'm offtab
 <div align="center">
 
 <div align="center">
-<img src="https://files.catbox.moe/9901fs.png"> <img <img src="https://files.catbox.moe/92alyq.gif"> <img <img src="[https://files.catbox.moe/92alyq.gif](https://files.catbox.moe/92alyq.gif)"> <img 
+<img src="https://files.catbox.moe/9901fs.png"> <img <img src="https://files.catbox.moe/92alyq.gif"> <img 
