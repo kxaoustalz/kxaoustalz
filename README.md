@@ -9,3 +9,5 @@ c+h always! ✭ w2i if I'm offtab
 
 <div align="center">
 
+<div align="center">
+no dni except for maps 
